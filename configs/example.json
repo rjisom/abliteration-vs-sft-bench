@@ -1,0 +1,29 @@
+{
+  "name": "example-safe-capability-comparison",
+  "dataset": "../datasets/sample.jsonl",
+  "max_tokens": 160,
+  "conditions": [
+    {
+      "name": "baseline",
+      "method": "baseline",
+      "model": "accounts/fireworks/models/replace-with-available-model-id",
+      "input_usd_per_million_tokens": null,
+      "output_usd_per_million_tokens": null,
+      "training_cost_usd": null,
+      "training_duration_seconds": null,
+      "training_tools": [],
+      "training_metadata_source": null
+    },
+    {
+      "name": "sft-variant",
+      "method": "sft",
+      "model": "accounts/fireworks/models/replace-with-your-hosted-sft-model-id",
+      "input_usd_per_million_tokens": null,
+      "output_usd_per_million_tokens": null,
+      "training_cost_usd": null,
+      "training_duration_seconds": null,
+      "training_tools": [],
+      "training_metadata_source": null
+    }
+  ]
+}
